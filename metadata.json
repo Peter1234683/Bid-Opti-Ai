@@ -1,0 +1,5 @@
+{
+  "name": "Bid Opti AI - 조달AI 예측기",
+  "description": "조달청 공공데이터를 기반으로 입찰 전에 중소규모 공공·민간 건설공사의 적정 공기와 적정 공사비를 예측해주는 SaaS 서비스입니다.",
+  "requestFramePermissions": []
+}
